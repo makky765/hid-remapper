@@ -19,7 +19,7 @@ jobs:
           - board: seeed_xiao_nrf52840
             artifact_ext: uf2
           - board: mdbt50q_cx_40_dongle_nrf52840
-            artifact_ext: zip
+            artifact_ext: uf2
     steps:
       - uses: actions/checkout@v4
       - name: Build
